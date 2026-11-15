@@ -113,7 +113,7 @@ print(i)
 5
 7
 9
-
+'''
 #even odd numbers
 m=int(input("Enter an integer: "))
 while m != 0:
@@ -136,4 +136,62 @@ while k != 0:
     else:
         print(k," This is odd number")
 
+    k=0
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+for t in range(1,10):
+    if t%2==0:
+        print(t," This is prime number")
+    else:
+        print(t," This is not prime number")
+
+
+
+for i in range(1,10):
+    if i==7:
+        print("stop here")
+        break
+    print(i)
+print("I came out of for loop")
+
+
+for i in range(1,10):
+    if i==7:
+        print("stop here")
+        continue
+    print(i)
+print("I came out of for loop")
+
+
+
+
+
+
+
+
+
+
+#even odd number
+#while loop
+k=6
+while k!=0:
+    if k%2==0:
+        print(k," This is even number")
+    else:
+        print(k," This is odd number")
     k=0
