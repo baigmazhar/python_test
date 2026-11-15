@@ -195,3 +195,13 @@ while k!=0:
     else:
         print(k," This is odd number")
     k=0
+
+
+#break and continue
+print("-------------------------")
+#continue
+for j in range(1,10):
+    if j==7:
+        print("skip this iteration")
+        continue
+    print(j)
