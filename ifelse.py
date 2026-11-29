@@ -207,3 +207,11 @@ for j in range(1,10):
     print(j)
 
 
+
+numbers = [10,15,20,25,30]
+
+for num in numbers:
+  if num%2==0:
+    print("even number")
+  else:
+    print("odd number")
