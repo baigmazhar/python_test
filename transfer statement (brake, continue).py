@@ -14,3 +14,11 @@ for i in range(1, 11):
         continue
     print(i)
 print("we come out from loop")
+
+
+#pass---we use this when we want enpty block means we don't want to print something
+for i in range(1, 5):
+    if i%2==0:
+        print("Even number")
+    else:
+        pass
