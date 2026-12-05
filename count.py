@@ -1,6 +1,6 @@
-g="abbccdd"
+g="abbbccdd"
 count=0
 for i in g:
-    if i=="a":      #this condition will TRUE 2 times
+    if i=="b":      #this condition will TRUE 3 times
         count= count+1
-print(count)
+print("b count is: ",count)
