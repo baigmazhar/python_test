@@ -15,3 +15,13 @@ if rev==j:
     print("Palindrome")
 else:
     print("Not Palindrome")
+
+
+k = "json"
+rev=k[::-1]
+for l in rev:
+    if l==k:
+        print("Palindrome")
+    else:
+        print("Not Palindrome")
+
