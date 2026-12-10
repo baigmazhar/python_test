@@ -107,3 +107,55 @@ print(l)
 print(output)
 
 
+#split() string to list
+s="python is language"
+result=s.split()
+print(result)
+
+#here we are using slicing to reverse the string
+s="python is language"
+#reverse the string, output should be "language is python"
+l=s.split()
+rev=l[::-1]
+print(rev)          #print reverse list
+out=" ".join(rev)   #print reverse string
+print(out)
+
+
+
+#here we are using reverse function to reverse the string
+s="python is language"
+#reverse the string, output should be "language is python"
+l=s.split()
+l.reverse()
+print(rev)          #print reverse list
+out=" ".join(l)   #print reverse string
+print(out)
+
+
+#find the maximum number from list
+l=[1,5,4,7,6,8,3]
+print(max(l))       #inbuild function
+
+
+#find the maximum number from list using logic
+l=[1,5,4,7,20,8,3]
+max=l[0]        #max variable stored 1 value
+for num in l:
+    if num>max:
+        max=num
+print(max)
+
+
+#find max and second maximum number from list using logic
+l=[1,5,4,7,20,8,3]
+max=l[0]
+s_max= float("-inf")
+for num in l:
+    if num>max:
+        s_max=max
+        max=num
+    elif num>s_max and num!=max:
+        s_max=num
+print("Maximum:",max)
+print("Second Maximum:",s_max)
